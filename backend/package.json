@@ -1,0 +1,11 @@
+{
+  "name": "elevator-backend",
+  "version": "1.0.0",
+  "description": "Backend do Simulador de Elevador (Python/Flask)",
+  "main": "backend_api.py",
+  "scripts": {
+    "start": "echo Use 'python backend_api.py' para iniciar o backend"
+  },
+  "author": "",
+  "license": "MIT"
+}

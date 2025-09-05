@@ -1,0 +1,12 @@
+{
+  "name": "elevator-frontend",
+  "version": "1.0.0",
+  "description": "Frontend do Simulador de Elevador",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo Abra o index.html no navegador"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
